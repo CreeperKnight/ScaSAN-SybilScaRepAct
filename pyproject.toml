@@ -16,10 +16,13 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=7.0"]
+test = ["pandas>=1.5", "pytest>=7.0", "scikit-learn>=1.2", "psutil>=5.9", "threadpoolctl>=3"]
+extra = ["pandas>=1.5", "scikit-learn>=1.2", "psutil>=5.9", "threadpoolctl>=3"]
+mgtab = ["torch>=2.1"]
 
 [project.scripts]
 scasan = "scasan.cli:main"
+scasan-extra = "scasan.extra.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

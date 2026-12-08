@@ -1,0 +1,18 @@
+measurements: results/extra/measurements
+data: data/processed/facebook
+out: results/extra/analysis
+seed: 2025
+repeats: 5
+budgets: [10, 50, 100, 500, 1000, 2000, 5000, 10000]
+fractions: [0.001, 0.005, 0.01, 0.02, 0.05, 0.10, 0.20]
+fpr_limits: [0.001, 0.005, 0.01, 0.05, 0.10]
+epsilons: [0.002, 0.001, 0.0005, 0.0001]
+strict: 1.0e-10
+tight: 1.0e-12
+matched: [0.01, 0.001]
+reference_random_graphs: 20
+timing_repeats: 5
+max_iterations: 10000
+rss_gib: 12
+timeout_seconds_per_job: 600
+

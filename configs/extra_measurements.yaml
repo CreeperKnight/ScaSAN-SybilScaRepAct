@@ -1,0 +1,31 @@
+seed: 2025
+seed_count: 10
+target_activity_count: 9
+alpha: 0.1
+beta: 0.04
+gamma: 0.425
+lambda1: 2.0
+lambda2: 3.0
+epsilon: 0.001
+maximum: 10000
+jump: 0.15
+k: 0
+activity_steps: 1
+core_repeats: 5
+robust_repeats: 5
+block_repeats: 3
+extra_blocks: 3
+timing_repeats: 3
+activity_scales: [1, 2, 4, 8]
+user_scales: [5000, 10000, 20000, 40000, 63891]
+friend_grid: [1600, 3200, 6400, 9600, 12800]
+incoming_grid: [0.00002, 0.00004, 0.00008, 0.00016, 0.00032, 0.00064, 0.00128]
+outgoing_grid: [0.27, 0.54, 1.08, 2.16, 4.32, 8.64, 17.28]
+scenarios:
+  D: [3200, 0.00002, 0.27]
+  F: [12800, 0.00002, 0.27]
+  I: [3200, 0.00128, 0.27]
+core_methods: [raw_san, agg_san, raw_vua, agg_vua, raw_sra, agg_sra, raw_vau, agg_san_weighted, agg_vua_weighted, raw_san_weighted, raw_vua_weighted, friendship, sybilrank, sybilscar_c]
+timeout_seconds: 600
+max_rss_gib: 12
+

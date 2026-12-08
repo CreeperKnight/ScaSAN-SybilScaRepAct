@@ -1,6 +1,6 @@
 # ScaSAN and SybilScaRepAct
 
-This repository contains the official source code, experiment configurations, tests, and supplementary materials for the manuscript:
+This repository contains the official source code, experiment configurations, tests, and additional materials for the manuscript:
 
 > **Exploring Social-activity Networks for Sybil Detection: Models and Efficient Algorithms**
 
@@ -15,6 +15,19 @@ This repository contains the official source code, experiment configurations, te
 * [Source code](./src/scasan)
 * [Experiment configuration](./configs/paper.yaml)
 * [Automated tests](./tests)
+
+## Extra experiments
+
+All extra experiments share one launcher. Run these commands from the repository root on Linux with Python 3.10 or newer.
+
+```bash
+python -m pip install -e '.[test,extra]'
+./scripts/extra_experiments.sh smoke --output results/extra/pilot
+./scripts/extra_experiments.sh test-analysis
+./scripts/extra_experiments.sh figures
+```
+
+The [extra guide](extra/README.md) lists stage commands, required datasets, and output locations. The [release tables](extra/results/) reproduce the [three paper figures](figure/extra/) directly. The original experiments have a [detailed reproduction guide](docs/reproduction.md).
 
 ## Overview
 
@@ -49,7 +62,10 @@ ScaSAN-SybilScaRepAct/
 │   └── paper.yaml            # Default parameters and sweep settings
 ├── data/                     # Raw and processed dataset directories
 ├── scripts/
-│   └── reproduce.sh          # End-to-end experiment script
+│   ├── reproduce.sh          # Original paper experiments
+│   └── extra_experiments.sh  # Extra experiments and figures
+├── extra/            # Stage guide, plot source, and release tables
+├── figure/extra/          # Three extra PDF figures
 ├── src/scasan/
 │   ├── algorithms.py         # Sybil-detection algorithms
 │   ├── attacks.py            # Attack injection and seed selection
